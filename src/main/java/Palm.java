@@ -8,6 +8,6 @@ public class Palm {
     }
 
     public double literPerDag(){
-        return 0.0;
+        return 0.5 * langdIMeter;
     }
 }
