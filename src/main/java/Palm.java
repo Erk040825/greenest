@@ -1,4 +1,5 @@
 public class Palm {
+    private static final double LITER_PER_METER_OCH_DAG = 0.5;
     private String namn;
     private double langdIMeter;
 
@@ -8,6 +9,6 @@ public class Palm {
     }
 
     public double literPerDag(){
-        return 0.5 * langdIMeter;
+        return LITER_PER_METER_OCH_DAG * langdIMeter;
     }
 }
